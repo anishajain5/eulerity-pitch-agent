@@ -1,0 +1,21 @@
+Eulerity Agentic Layer — Launched May 2026
+
+In May 2026, Eulerity launched its agentic layer — a fully autonomous, AI-driven marketing execution system that bridges paid and organic channels for the first time on a single platform.
+
+What the agentic layer does:
+Traditional digital advertising platforms require human decision-making at every step: which creative to run, when to adjust budgets, which audiences to target, and how to respond to performance shifts. The Eulerity agentic layer replaces these decisions with autonomous AI agents that operate continuously without human intervention.
+
+Key capabilities launched in May 2026:
+- Paid-to-organic amplification: Campaigns that perform well in paid channels automatically generate organic content variants for social media, blog, and SEO — creating a compounding effect where paid success drives organic growth
+- TikTok integration with AI-generated short-form video content: The agentic layer generates TikTok-native video ads and organic posts automatically from brand assets and performance data
+- OpenAI integration: The creative generation layer uses OpenAI's image and video generation models alongside Anthropic's language models for a best-of-class content production workflow
+- Unified paid/organic dashboard: For the first time, brands can see their paid advertising performance and organic content performance side-by-side with unified attribution
+- Autonomous budget reallocation: AI agents shift budgets between channels, campaigns, and locations in real-time based on live performance signals — no human approval required within pre-set guardrails
+- Creative performance prediction: Before launching new creative, the system predicts expected performance based on historical data across the network
+
+Why this matters for multi-location brands:
+The paid-to-organic compounding effect is especially powerful for franchise brands. A winning campaign for one location generates organic content that can be adapted and deployed across all other locations. The network effect accelerates: each location's performance improves not just its own organic presence but contributes to a library of proven content for the whole brand.
+
+The autonomous operation model means franchisees no longer need to think about when to refresh creative or how to respond to a slow month. The AI detects the signals and responds automatically.
+
+The May 2026 agentic layer launch represents Eulerity's transition from an AI-assisted platform to a fully agentic one — moving from AI that helps humans make decisions to AI that makes decisions within human-defined guardrails.

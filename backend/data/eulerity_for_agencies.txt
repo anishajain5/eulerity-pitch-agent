@@ -1,0 +1,26 @@
+Eulerity for Agencies: Scale Client Campaigns Without Scaling Headcount
+
+Eulerity's agency offering gives marketing agencies the infrastructure to manage digital advertising for multi-location brand clients at a scale that would be operationally impossible through traditional account management.
+
+The agency problem:
+Agencies win multi-location brand accounts and then face a resourcing crisis. Managing 100 franchise locations means 100 sets of campaigns, 100 creative reviews, 100 budget conversations, and 100 performance reports. Agencies either hire proportionally (expensive) or under-serve (churn risk). Eulerity's platform makes it possible to manage hundreds of locations with a small team.
+
+Self-serve and managed service models:
+Eulerity supports both white-labeled self-serve (the brand's operators log in and manage their own campaigns) and fully managed service (the agency manages everything centrally). Most agency clients use a hybrid: franchisees control budgets and local messaging within templates, while the agency manages creative production, channel strategy, and performance optimization.
+
+Smart templates:
+Agencies build templates once. Franchisees (or brand operators) customize within approved parameters. Eulerity's AI generates the final creative assets from these templates automatically. The agency doesn't need to produce individual assets for each location.
+
+Centralized client data:
+All client performance data — across every location, every channel, every campaign — is accessible in a single agency dashboard. Agencies can filter by brand, region, location tier, or campaign type. No more pulling CSVs from 12 different platform accounts.
+
+Scalable deployment:
+When a brand expands, adding new locations to the platform takes minutes. The new location inherits the brand's templates, targeting parameters, and budget guidelines automatically. The agency doesn't need to rebuild campaign structure for each new opening.
+
+White-label reporting:
+Agency-branded performance reports can be generated automatically and shared with brand clients on a scheduled cadence. Reports include cross-channel attribution, location-level breakdowns, and benchmark comparisons.
+
+Why agencies choose Eulerity over managing platforms directly:
+- Managing 200 locations across Google and Meta means 400 ad accounts, 400 billing profiles, and 400 logins — or a complex MCC structure with limited cross-location insights. Eulerity consolidates everything into one workspace.
+- Eulerity's AI handles the routine optimization work (bid adjustments, budget pacing, creative rotation) that consumes junior account manager time.
+- The platform's cross-learning AI means every new location client benefits from aggregate performance data — agencies can offer faster results than a client could achieve starting from scratch on a standard platform.

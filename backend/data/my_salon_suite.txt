@@ -1,0 +1,19 @@
+My Salon Suite x Eulerity: Agentic AI Marketing for 350+ Suite Locations
+
+My Salon Suite is a franchise concept that leases private salon suites to independent beauty professionals. With 350+ locations across the United States, the brand's marketing challenge is unique: each suite is occupied by an independent stylist, colorist, or esthetician who is simultaneously a tenant and a representative of the My Salon Suite brand.
+
+Eulerity's agentic AI marketing platform was deployed to drive both franchise-level brand awareness and suite-level occupancy campaigns simultaneously.
+
+Key results:
+- 350+ active locations on the Eulerity platform
+- Agentic AI marketing running continuously across all locations without manual campaign management
+- Featured as a case study in Eulerity's "Beyond the Buzzwords: Real AI for Real Brands" webinar series
+- Demonstrated AI-driven campaign optimization at the suite operator level
+
+The agentic marketing capability is the key differentiator here. Traditional ad platforms require someone — a franchisee, a marketing manager, or an agency — to monitor campaigns, adjust budgets, and refresh creative. Eulerity's agentic layer does this autonomously: it detects underperforming campaigns, reallocates budgets in real-time, and generates new creative variants without human intervention.
+
+For My Salon Suite, this meant the corporate marketing team could set up campaigns for all 350+ locations and let the system optimize without a proportional increase in marketing headcount.
+
+The suite-level personalization was also significant: campaigns for individual locations could reference local suite availability, specific service types popular in that market, and local pricing — all generated dynamically by the AI.
+
+My Salon Suite's partnership with Eulerity was highlighted as a real-world example of agentic AI delivering practical business results, not just theoretical capability — countering the "AI hype vs. AI reality" skepticism common in franchise marketing conversations.

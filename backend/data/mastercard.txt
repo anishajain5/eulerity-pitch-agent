@@ -1,0 +1,18 @@
+Mastercard x Eulerity: Global Scale, Agile Execution
+
+Mastercard partnered with Eulerity to power its multi-market digital advertising operations across 45+ countries. The platform's AI-driven campaign infrastructure enabled Mastercard to maintain consistent brand standards while adapting creative and messaging to local market contexts.
+
+Key results:
+- 85% year-over-year activation growth across markets
+- 99.56% platform uptime ensuring uninterrupted campaign delivery
+- Scaled to 45+ countries without proportional headcount increases
+- Processed 150+ API requests per second at peak, enabling real-time optimization
+- Agile collaboration model: Mastercard's global marketing team coordinated with regional operators through a single platform
+
+The Eulerity platform's cross-learning AI agents analyzed performance data across all Mastercard markets simultaneously, surfacing what creative formats, bid strategies, and audience segments drove the highest activation rates in each region. This allowed Mastercard's team to act on global learnings locally rather than running isolated A/B tests in each market.
+
+The 99.56% uptime figure was critical for a financial services brand where campaign continuity directly impacts card activation rates. Any outage during a promotional window could mean missed activation targets in key markets.
+
+Mastercard's use case demonstrates Eulerity's ability to serve enterprise-grade requirements: ISO-compliant infrastructure, detailed audit trails, role-based access for global teams, and the flexibility to support both brand-managed and agency-managed workflow models.
+
+For brands looking to scale digital advertising globally without sacrificing brand compliance or performance visibility, Mastercard's results represent what's possible with the right AI-native infrastructure.

@@ -1,0 +1,18 @@
+Uber Eats x Eulerity: Launching Tens of Thousands of Restaurants at Scale
+
+Uber Eats faced a unique challenge: onboarding tens of thousands of restaurant partners onto digital advertising, most of whom had zero prior digital marketing experience. Eulerity's platform was selected to power the advertising infrastructure behind Uber Eats' restaurant marketing program.
+
+Key results:
+- 13%+ Google click-through rate (CTR) — well above industry benchmarks of 2-5%
+- 6x social media reach amplification across partner restaurant campaigns
+- 20% organic lift driven by paid-to-organic content amplification
+- Sub-10-minute campaign launch time for new restaurant partners
+- AI creative engine generated brand-compliant, locally-relevant ads at scale
+
+The sub-10-minute launch time was transformational. Previously, onboarding a restaurant partner to run digital ads could take days of back-and-forth on creative, targeting, and budget setup. Eulerity's templated, AI-assisted workflow compressed this to a single onboarding session.
+
+The AI creative engine pulled restaurant-specific data (menu items, location, delivery radius, promotional offers) and generated ad creative automatically. This meant a single franchise marketing manager could activate thousands of locations without custom creative work for each one.
+
+The 20% organic lift was an unexpected compounding effect: paid campaigns drove traffic that generated reviews, user-generated content, and social sharing, which in turn boosted organic search rankings for individual restaurant pages.
+
+For delivery platforms, food service brands, or any network where you need to activate hundreds or thousands of individual locations simultaneously, Uber Eats' results show the power of an AI-native platform built for scale from day one.

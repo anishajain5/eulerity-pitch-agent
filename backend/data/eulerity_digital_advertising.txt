@@ -1,0 +1,26 @@
+Eulerity Digital Advertising Platform: How It Works
+
+Eulerity is an AI-native digital advertising platform built specifically for multi-location brands. Unlike traditional ad management tools or agencies, Eulerity's platform is built on direct API connections to every major ad channel and an AI layer that optimizes campaigns in real-time across the entire network.
+
+Channel coverage:
+- Google Ads (Search, Display, YouTube, Performance Max)
+- Meta (Facebook and Instagram — feed, stories, reels, and carousel formats)
+- Apple Ads (App Store and Apple Search Ads)
+- Microsoft Advertising (Bing Search and LinkedIn Audience Network)
+- TikTok (in-feed video, spark ads, and branded hashtag campaigns)
+
+All channel connections are direct API integrations — no third-party middleware. This means Eulerity has first-party access to performance data from every platform, enabling true cross-channel optimization rather than siloed channel reporting.
+
+How the AI optimization works:
+The platform's AI agents analyze performance signals across every campaign, location, and channel simultaneously. When one location's campaign finds a high-performing audience segment, bid strategy, or creative format, that learning is propagated across the network. New locations launch with the benefit of the network's accumulated performance data — not from zero.
+
+Creative generation:
+Eulerity's AI creative engine generates brand-compliant ad assets at scale. Input: brand guidelines, product/service catalog, location data, and promotional offers. Output: platform-optimized creative across all aspect ratios and formats. Creative is refreshed automatically to avoid ad fatigue.
+
+Budget optimization:
+Budgets are managed dynamically. The AI redistributes spend across channels and campaigns based on real-time performance signals — shifting budget from underperforming channels to high-performing ones within the parameters set by the marketing team.
+
+Reporting and transparency:
+Every campaign, every location, every dollar of spend is visible in a single dashboard. Franchisors can see network-wide performance. Franchisees see their own location's performance. Both views update in real-time with 99.56% uptime.
+
+Eulerity's platform is channel-agnostic by design — the same AI infrastructure manages Google, Meta, TikTok, and every other connected channel simultaneously, eliminating the silos that make multi-channel advertising operationally complex.

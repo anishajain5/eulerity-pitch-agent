@@ -1,0 +1,32 @@
+Eulerity for Multi-Location Brands and Franchises
+
+Eulerity was built from the ground up for one specific use case: multi-location brands that need to run digital advertising at scale without sacrificing brand consistency or local relevance.
+
+The core problem Eulerity solves:
+Most digital advertising platforms were designed for single-location businesses or national campaigns. When you try to use them for franchise or multi-location advertising, you hit a fundamental tension: the tools that give local operators flexibility also give them the ability to go off-brand. The tools that enforce brand consistency leave no room for local relevance. Eulerity's tiered permission model resolves this.
+
+How Eulerity serves brand marketing teams:
+- Set brand guardrails: logo usage, color palettes, approved messaging, prohibited claims
+- Build templates for local operators with approved customization zones
+- Access network-wide performance dashboards to see what's working across all locations
+- Identify top-performing locations and propagate their strategies network-wide
+- Enterprise contract structures for brands with 50+ locations
+
+Cross-learning AI agents:
+Eulerity's AI doesn't just optimize each location's campaigns independently. It identifies patterns across the entire network — what creative formats drive the most conversions in specific market types, which audience segments respond to specific offers, which bid strategies outperform in competitive markets. Every location gets smarter as the network grows.
+
+Franchise activation:
+Getting franchisees to actually run digital advertising is the first challenge. Eulerity's onboarding workflow is designed to minimize the time between a franchisee signing up and their first campaign going live. The sub-10-minute campaign launch time means even the least tech-savvy operator can be up and running quickly.
+
+Hyper-localized creative:
+Eulerity's AI generates creative that is locally relevant without requiring manual creative production for each location. Location name, local offer, local landmark references, and local audience data are all incorporated automatically.
+
+Brand consistency at scale:
+Every piece of creative that goes live through Eulerity is checked against brand guidelines before it runs. No rogue fonts. No off-brand colors. No unauthorized claims. Brand compliance is built into the workflow, not enforced after the fact.
+
+Enterprise features:
+- Role-based access control (corporate, regional manager, franchisee levels)
+- Multi-brand support for portfolio companies managing multiple franchise brands
+- API access for integration with brand's existing marketing stack
+- Custom reporting and data export for enterprise analytics workflows
+- Dedicated customer success management for enterprise contracts
